@@ -1,0 +1,10 @@
+[package]
+name = "alarmo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.34.2"
+egui_alignments = "0.3.8"
+reqwest = { version = "0.13.4", features = ["blocking", "json", "form", "multipart"] }
+serde = { version = "1.0.228", features = ["derive"] }
